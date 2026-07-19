@@ -1,0 +1,2 @@
+# AutoML-Insight-AI-Powered-Data-Analysis-and-Machine-Learning-Platform
+AutoML Insight is an AI-powered platform that automates the complete data analysis and machine learning workflow. It allows users to upload datasets, perform data cleaning, generate exploratory data analysis (EDA), visualize data, engineer features, train and compare multiple machine learning models, explain predictions using SHAP, answer dataset-related questions in natural language, and generate downloadable HTML/PDF reports through an easy-to-use web interface.
